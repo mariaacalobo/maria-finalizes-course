@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Guide Lana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: #eae9e4;
+            color: #453935;
+            margin: 0;
+            padding: 0;
+        }
+        .guide-container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            gap: 3rem;
+        }
+        .palette {
+            flex: 1;
+            min-width: 220px;
+        }
+        .palette-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: #4F772D;
+            margin-bottom: 1.2rem;
+            letter-spacing: 1px;
+        }
+        .swatch-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .swatch-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.1rem;
+        }
+        .swatch-circle {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            margin-right: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border: 2px solid #eae9e4;
+        }
+        .swatch-green { background: #4F772D; }
+        .swatch-bege { background: #eae9e4; border: 2px solid #bfbba3; }
+        .swatch-brown { background: #453935; }
+        .swatch-bege2 { background: #bfbba3; }
+        .swatch-red { background: #d66; }
+        .swatch-dicas { background: #7bbf72; }
+        .swatch-tutoriais { background: #8fa6d6; }
+        .swatch-padroes { background: #e9a6b4; }
+        .swatch-label {
+            font-size: 1rem;
+            color: #453935;
+            font-family: 'Nunito', sans-serif;
+        }
+        .swatch-code {
+            font-size: 0.95rem;
+            color: #bfbba3;
+            margin-left: 0.5rem;
+        }
+
+        .typography {
+            flex: 2;
+            min-width: 320px;
+        }
+        .typography-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: #4F772D;
+            margin-bottom: 1.2rem;
+            letter-spacing: 1px;
+        }
+        .type-demo {
+            margin-bottom: 1.2rem;
+        }
+        .type-h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #4F772D;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+        .type-h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #4F772D;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+        .type-h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #4F772D;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+        .type-h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: #4F772D;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+        .type-h5 {
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            color: #453935;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+        }
+        .type-body {
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            color: #453935;
+            margin-bottom: 0.3rem;
+        }
+        .type-link {
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            color: #4F772D;
+            text-decoration: underline;
+            margin-bottom: 0.3rem;
+        }
+        .type-label {
+            font-size: 0.95rem;
+            color: #bfbba3;
+            margin-left: 0.7rem;
+        }
+
+        .buttons-demo {
+            margin-top: 2.5rem;
+        }
+        .buttons-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: #4F772D;
+            margin-bottom: 1.2rem;
+            letter-spacing: 1px;
+        }
+        .btn-row {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .btn {
+            font-family: 'Nunito', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            padding: 0.6rem 1.5rem;
+            margin-bottom: 0.7rem;
+            transition: background 0.3s, color 0.3s, transform 0.2s;
+        }
+        .btn-primary {
+            background: #4F772D;
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background: #35551a;
+        }
+        .btn-secondary {
+            background: #453935;
+            color: #fff;
+        }
+        .btn-secondary:hover {
+            background: #241d1b;
+        }
+        .btn-outline {
+            background: #fff;
+            color: #4F772D;
+            border: 2px solid #4F772D;
+        }
+        .btn-outline:hover {
+            background: #4F772D;
+            color: #fff;
+        }
+        .btn-red {
+            background: #d66;
+            color: #fff;
+        }
+        .btn-red:hover {
+            background: #bfbba3;
+            color: #453935;
+        }
+        .btn-pill {
+            border-radius: 30px;
+            background: #bfbba3;
+            color: #453935;
+        }
+        .btn-pill:hover {
+            background: #4F772D;
+            color: #fff;
+        }
+
+        @media (max-width: 900px) {
+            .guide-container {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            .palette, .typography {
+                min-width: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="guide-container">
+        <!-- Color Palette -->
+        <aside class="palette">
+            <div class="palette-title">Palete de cores</div>
+            <ul class="swatch-list">
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-green"></span>
+                    <span class="swatch-label">Verde Principal</span>
+                    <span class="swatch-code">#4F772D</span>
+                </li>
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-bege"></span>
+                    <span class="swatch-label">Bege Fundo</span>
+                    <span class="swatch-code">#eae9e4</span>
+                </li>
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-brown"></span>
+                    <span class="swatch-label">Castanho Texto</span>
+                    <span class="swatch-code">#453935</span>
+                </li>
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-bege2"></span>
+                    <span class="swatch-label">Bege Médio</span>
+                    <span class="swatch-code">#bfbba3</span>
+                </li>
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-red"></span>
+                    <span class="swatch-label">Vermelho Preço</span>
+                    <span class="swatch-code">#d66</span>
+                </li>
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-dicas"></span>
+                    <span class="swatch-label">Dicas</span>
+                    <span class="swatch-code">#7bbf72</span>
+                </li>
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-tutoriais"></span>
+                    <span class="swatch-label">Tutoriais</span>
+                    <span class="swatch-code">#8fa6d6</span>
+                </li>
+                <li class="swatch-item">
+                    <span class="swatch-circle swatch-padroes"></span>
+                    <span class="swatch-label">Padrões</span>
+                    <span class="swatch-code">#e9a6b4</span>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Typography -->
+        <main class="typography">
+            <div class="typography-title">Tipografia</div>
+            <div class="type-demo type-h1">Título 1 <span class="type-label">(2.5rem / 40px, Playfair Display)</span></div>
+            <div class="type-demo type-h2">Título 2 <span class="type-label">(2rem / 32px, Playfair Display)</span></div>
+            <div class="type-demo type-h3">Título 3 <span class="type-label">(1.5rem / 24px, Playfair Display)</span></div>
+            <div class="type-demo type-h4">Título 4 <span class="type-label">(1.2rem / 19px, Playfair Display)</span></div>
+            <div class="type-demo type-h5">Título 5 <span class="type-label">(1rem / 16px, Nunito)</span></div>
+            <div class="type-demo type-body">
+                Este é o corpo do texto. Lorem ipsum dolor sit amet, consectetur adipiscing elit. <span class="type-label">(1rem / 16px, Nunito)</span>
+            </div>
+            <div class="type-demo type-link">
+                Este é um link em linha <span class="type-label">(1rem / 16px, Nunito)</span>
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons-demo">
+                <div class="buttons-title">BOTÕES</div>
+                <div class="btn-row">
+                    <button class="btn btn-primary">Botão</button>
+                    <button class="btn btn-red">Botão</button>
+                    <button class="btn btn-secondary">Botão</button>
+                    
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
